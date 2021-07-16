@@ -1,9 +1,9 @@
 ---
-- layout: mei
-- title: In Memoriam Zach Walker
-- author: Anderson, T.J.
-- permalink: /anderson-in-memoriam/
-- document: anderson_in_memoriam_zach_walker.mei
+     layout: mei
+     title: In Memoriam Zach Walker
+     author: Anderson, T.J.
+     permalink: /anderson-in-memoriam/
+     document: anderson_in_memoriam_zach_walker.mei
 ---
 
 - In *In memoriam Zach Walker* New York: American Composers Alliance, 1968.
@@ -11,5 +11,6 @@
 
 If use use a static image file (.png) instead of an mei file you will need to use "post" for layout and swap "document" with image." As follows:
 
-- layout: post
-- image: filename.png
+---
+     layout: post
+     image: filename.png
