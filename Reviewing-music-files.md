@@ -15,40 +15,41 @@
 
 **Adding Metadata**
 - Open the mei file directly from GitHub in your Atom Editor and make any necessary corrections
+- Make sure Atom tells you the file is well-formed and valid. If it is not, check for errors and correct them if you can
 - Add/review the following metadata within the <respStmt> section:
 
-            `<respStmt>`
+            `<respStmt>
               
-               `<persName role="composer">composer's name</persName>`
+                <persName role="composer">composer's name</persName>
 
-               `<persName role="transcriber">insert name</persName>`
+                <persName role="transcriber">insert name</persName>
 
-               `<persName role="reviewer">insert name</persName>`
+                <persName role="reviewer">insert name</persName>
 
-            `</respStmt>`
+             </respStmt>`
 
 - Add/review the following metadata within the <pubStmt> section:
 
 
-         `<pubStmt>`
+         `<pubStmt>
 
 
-            `<publisher>Rebalancing the Music Canon</publisher>`
+             <publisher>Rebalancing the Music Canon</publisher>
 
          <!--The date is automatically generated when file is exported from MuseScore-->
-            `<date isodate="2021-05-07" type="encoding-date">2021-05-07</date>`
+             <date isodate="2021-05-07" type="encoding-date">2021-05-07</date>
 
 
-            `<availability>`
+             <availability>
 
-               `<useRestrict>The incipits are provided for educational use only and are not to be used commercially. Incipits are assigned a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.</useRestrict>`
+                <useRestrict>The incipits are provided for educational use only and are not to be used commercially. Incipits are assigned a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.</useRestrict>
 
-            `</availability>`
+             </availability>
 
-            `<identifier>`
+             <identifier>
 
-            `<ref target="https://rebalancing-music-canon.com/"/>`
+             <ref target="https://rebalancing-music-canon.com/"/>
 
-            `</identifier>`
+             </identifier>
 
-         `</pubStmt>`
+          </pubStmt>`
