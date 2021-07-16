@@ -13,4 +13,7 @@
 If use use a static image file (.png) instead of an mei file you will need to use "post" for layout and swap "document" with image." As follows:
 
     layout: post
+    title:
+    author:
+    permalink:
     image: filename.png
