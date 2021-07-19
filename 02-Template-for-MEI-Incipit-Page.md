@@ -1,3 +1,5 @@
+Template files are located in the [repository in this folder](https://github.com/annakijas1/rebalancing-music-canon/tree/main/_templates)
+
 At the top of each incipit page you need to include these five elements
 
 ---
