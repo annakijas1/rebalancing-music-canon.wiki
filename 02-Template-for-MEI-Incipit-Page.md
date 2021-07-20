@@ -9,7 +9,7 @@ At the top of each incipit page you need to include these five elements
     permalink: /last-name-short-title or opus/number/
     document: mei filename
 
-Provide citation details about this composition based on the exact score used to create the incipits. 
+Provide citation details about this composition based on the exact score used to create the incipit. 
 - Start the citation with "In" and use an asterisk * around the title to italicize it.
 
 Add a link to Primo, the stacks location, and call number 
