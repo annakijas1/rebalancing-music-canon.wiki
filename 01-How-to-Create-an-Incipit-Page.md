@@ -12,3 +12,5 @@ Use the information about the composition found in your spreadsheet and then loo
 
 Additional editions information
 - If there is a digitized edition available in IMSLP, HathiTrust, etc., add the link below the citation as shown in the template below.
+
+Proof read the incipit page and view it on the website to make sure there are no extra spaces, missing punctuation, or misspelled text.
