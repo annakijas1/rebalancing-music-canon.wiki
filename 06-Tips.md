@@ -5,7 +5,7 @@ When there is an editor of a volume, add their name following the title before t
 
 **Hyperlinking**
 When hyperlinking in a md file include target="_blank" in the link so the page will open in a new window.
-- For example: <a href="http://ks4.imslp.info/files/imglnks/usimg/d/d5/IMSLP364818-PMLP23855-Carreno_-_Gottschalck_Waltz.pdf" target="_blank">IMSLP.org</a>
+- For example: `<a href="http://ks4.imslp.info/files/imglnks/usimg/d/d5/IMSLP364818-PMLP23855-Carreno_-_Gottschalck_Waltz.pdf" target="_blank">IMSLP.org</a>`
 
 **Removing a final or double barline at the end of an incipit**
 - Open the MEI XML file and check if there is a double barline at the end
