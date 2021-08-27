@@ -55,6 +55,7 @@
           </pubStmt>`
 
 **Update the tempo marking elements**
+
 An un-edited MEI file will include tempo elements in separate lines, like this:
 
      <tempo xml:id="t9lcysj" place="above" staff="1" tstamp="1.000000" xml:lang="it" midi.bpm="120.000000" mm.unit="2">
