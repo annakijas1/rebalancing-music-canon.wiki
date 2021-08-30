@@ -18,7 +18,7 @@ Add a link to Primo, the stacks location, and call number
 If a digital edition is available link to it and identify website/name of site. 
 - Type in: "Other editions available in <a href="external link" target="_blank">enter the name of the site here</a>"
 
----
+
 If use use a static image file (.png) instead of an mei file you will need to use "post" for layout and swap "document" with image." As follows:
 
     layout: post
