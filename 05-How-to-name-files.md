@@ -1,5 +1,5 @@
 - Use all lowercase letters (e.g. anderson_in_memoriam_zach_walker.md)
-- Do not include accents/diacritics (e.g. leon.md)
+- Do not include accents/diacritics, for example leon.md NOT león.md
 - *Composer page* should use lowercase letters without any accents (e.g. carreno.md)
 - *MEI filename* should use underscores and end in .mei (e.g. anderson_in_memoriam_zach_walker.mei)
 - *MEI incipit page* should use a hyphen after the last name followed by underscores and end in .md (e.g. anderson-in_memoriam_zach_walker.md)
