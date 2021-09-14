@@ -1,3 +1,5 @@
+These are the locations for the files in the GitHub repository:
+
 - _texts: all composer page files and incipit page files go into the texts folder
 
 - assets/mei: all mei incipit files go into the mei folder
