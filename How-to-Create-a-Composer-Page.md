@@ -1,0 +1,3 @@
+Each composer will need to have their own file within the texts folder in the repository.
+
+Use the name of the composer that appears in the library record (in JumboSearch) associated with their composition. If there are spelling discrepancies or variants you can check the [Library of Congress Name Authority File](https://id.loc.gov/authorities/names.html) or the [Virtual International Authority File](https://viaf.org/). You can also use these resources to check their birth/death dates.
