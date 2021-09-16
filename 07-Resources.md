@@ -13,6 +13,7 @@
 
 ## Tools used for this project
 * [Atom XML Editor](https://atom.io/)
+* [GitHub Desktop](https://github.com/)
 * [MuseScore Notation Software](https://musescore.org/en)
 * [Verovio Music Notation Engraving Library](https://www.verovio.org/index.xhtml)
 * [Verovio Editor](https://editor.verovio.org/)
