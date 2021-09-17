@@ -38,6 +38,4 @@ If a tempo marking appears out of order, such as "Vivace -176 (Quarter note) = 1
 
 Rewrite the section with the following encoding, which will reorder the tempo marking correctly as "Vivace (Quarter note) = 160-176"
 
-                        `<rend xml:id="rend-0000000621840684" fontweight="bold">Vivace </rend>`
-
-                        `<rend xml:id="rend-0000000405400175" fontname="VerovioText"></rend> = 160-176</tempo>`
+                        `<rend xml:id="rend-0000000405400175" fontname="VerovioText">Vivace </rend> = 160-176</tempo>`
