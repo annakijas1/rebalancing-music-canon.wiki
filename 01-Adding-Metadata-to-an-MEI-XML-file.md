@@ -58,5 +58,5 @@ In order to control how the tempo markings appear on the rendered HTML page you 
 
 It is also possible to include the tempo marking in the MEI XML without rendering it in Verovio. For example, if a work had a tempo marking of one dotted quarter note played at 96 bpm played Allegro molto agitato would be written like this:
 
-`<tempo staff="1" place="above" tstamp="1" mm="96" mm.unit="4" mm.dots="1">Allegro
-                molto agitato.</tempo>`      
+    <tempo staff="1" place="above" tstamp="1" mm="96" mm.unit="4" mm.dots="1">Allegro
+                molto agitato.</tempo>     
