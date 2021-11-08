@@ -1,9 +1,11 @@
 **Citations**
+
 When there is an editor of a volume, add their name following the title before the publisher info.
 - For example: In *Music for piano. II,* edited by Sylvia Glickman. Bryn Mawr, Pa.: Hildegard Pub., 1997.
 - View this [example](https://github.com/annakijas1/rebalancing-music-canon/blob/main/_texts/beach-op015_no1_in_autumn.md)
 
 **Hyperlinking**
+
 When hyperlinking in a md file include target="_blank" in the link so the page will open in a new window.
 - For example: `<a href="http://ks4.imslp.info/files/imglnks/usimg/d/d5/IMSLP364818-PMLP23855-Carreno_-_Gottschalck_Waltz.pdf" target="_blank">IMSLP.org</a>`
 
@@ -25,10 +27,10 @@ When hyperlinking in a md file include target="_blank" in the link so the page w
 
                `<scoreDef key.sig="3f" meter.count="4" meter.sym="common" meter.unit="4"/>`
 
--Delete the line (or lines) from the MEI file and the time signature will no longer appear at the beginning of your incipit
+- Delete the line (or lines) from the MEI file and the time signature will no longer appear at the beginning of your incipit
 
 ***Updating the tempo marking***   
-If a tempo marking appears out of order, such as "Vivace -176 (Quarter note) = 160" find the section with this information in the MEI XML:
+- If a tempo marking appears out of order, such as "Vivace -176 (Quarter note) = 160" find the section with this information in the MEI XML:
           
                         `<rend xml:id="rend-0000000621840684" fontweight="bold">Vivace </rend>`
 
@@ -41,6 +43,7 @@ Rewrite the section with the following encoding, which will reorder the tempo ma
                         `<rend xml:id="rend-0000000405400175" fontname="VerovioText">Vivace </rend> = 160-176</tempo>`
 
 ***Adding in a missing tempo marking***
+
 If there should be a tempo marking in the score, but it does not appear in the MEI XML file, you can add one in based on the original score used for the transcription. In the metadata header of the MEI XML you will add the `<tempo>` element after the final `</staff>` element and before the `</measure>` element for the measure n="1" section. If there is a `<dir>` element before the `</measure>` element, place the `<tempo>` section above the `<dir>` element, like this:
 
 `   <tempo place="above" staff="1" tstamp="1">
@@ -54,4 +57,5 @@ The tempo marking of "Allegretto non troppo (M.M.  = 108)" should be updated 
 The symbol  represents a quarter note. Refer to this page to find a listing of notes represented by unicode. 
 
 ***Cross-staff chord***
+
 Use the @stem.with attribute to indicate that a stem will join a note on an adjacent stave. Identify "above" or "below" depending on the direction of the stem. View more details at [https://music-encoding.org/guidelines/v4/content/cmn.html#cmnChordsStems](https://music-encoding.org/guidelines/v4/content/cmn.html#cmnChordsStems).
