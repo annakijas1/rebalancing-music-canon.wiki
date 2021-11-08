@@ -52,3 +52,6 @@ If there should be a tempo marking in the score, but it does not appear in the M
 
 The tempo marking of "Allegretto non troppo (M.M.  = 108)" should be updated based on your incipit's tempo marking.
 The symbol  represents a quarter note. Refer to this page to find a listing of notes represented by unicode. 
+
+***Cross-staff chord***
+Use the @stem.with attribute to indicate that a stem will join a note on an adjacent stave. Identify "above" or "below" depending on the direction of the stem. View more details at [https://music-encoding.org/guidelines/v4/content/cmn.html#cmnChordsStems](https://music-encoding.org/guidelines/v4/content/cmn.html#cmnChordsStems).
