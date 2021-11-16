@@ -1,4 +1,6 @@
-Each incipit will need to have its own file within the texts folder in the repository.
+Each incipit will need to have its own file within the texts folder in the repository. 
+* The filename should follow this general model: lastname-title.md, so for example: leon-momentum.md. 
+* If a title has multiple words or includes a number or mvt it will look like this: lastname-title_title_number.md, so for example: kay-five_portraits_001.md. 
 
 Use the information about the composition found in your spreadsheet and then look up the same edition in JumboSearch in order to confirm the citation details, including:
 - full title
