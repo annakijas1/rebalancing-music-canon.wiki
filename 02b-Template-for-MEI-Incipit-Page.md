@@ -25,3 +25,6 @@ If use use a static image file (.png) instead of an mei file you will need to us
     image: filename.png
 
 View an [example](https://github.com/annakijas1/rebalancing-music-canon/blob/main/_texts/beach-op015_no1_in_autumn.md) of an MEI incipit page
+
+* The filename should follow this general model: lastname-title.md, so for example: leon-momentum.md. 
+* If a title has multiple words or includes a number or mvt it will look like this: lastname-title_title_number.md, so for example: kay-five_portraits_001.md. 
