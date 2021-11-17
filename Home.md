@@ -13,4 +13,3 @@ In this wiki you will find instructions for working with content for this projec
 * 05 Where do files live?
 * 06 Tips
 * 07 Resources
-* 08 Unicode Block Notation Symbols
