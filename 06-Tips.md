@@ -40,21 +40,20 @@ When hyperlinking in a md file include target="_blank" in the link so the page w
 
 Rewrite the section with the following encoding, which will reorder the tempo marking correctly as "Vivace (Quarter note) = 160-176"
 
-                        `<rend xml:id="rend-0000000405400175" fontname="VerovioText">Vivace </rend> = 160-176</tempo>`
+                        `<rend xml:id="rend-0000000405400175" fontname="VerovioText">Vivace Quarter Note</rend> = 160-176</tempo>`
 
 ***Adding in a missing tempo marking***
 
 If there should be a tempo marking in the score, but it does not appear in the MEI XML file, you can add one in based on the original score used for the transcription. In the metadata header of the MEI XML you will add the `<tempo>` element after the final `</staff>` element and before the `</measure>` element for the measure n="1" section. If there is a `<dir>` element before the `</measure>` element, place the `<tempo>` section above the `<dir>` element, like this:
 
 `   <tempo place="above" staff="1" tstamp="1">
-                     <rend fontname="VerovioText">Allegretto non troppo (M.M.  = 108)</rend></tempo>`
+                     <rend fontname="VerovioText">Allegretto non troppo (M.M. Quarter Note = 108)</rend></tempo>`
 
 `   <dir xml:id="d8a2a75" place="below" staff="1" tstamp="1.000000" vgrp="40">
                         <rend xml:id="rzaahol" fontstyle="italic" fontweight="bold">pp</rend>
                      </dir>`
 
-The tempo marking of "Allegretto non troppo (M.M.  = 108)" should be updated based on your incipit's tempo marking.
-The symbol  represents a quarter note. Refer to this page to find a listing of notes represented by unicode. 
+The tempo marking of "Allegretto non troppo (M.M. Quarter Note = 108)" should be updated based on your incipit's tempo marking.
 
 ***Cross-staff chord***
 
