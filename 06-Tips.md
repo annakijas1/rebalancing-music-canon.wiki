@@ -46,15 +46,23 @@ Rewrite the section with the following encoding, which will reorder the tempo ma
 
 If there should be a tempo marking in the score, but it does not appear in the MEI XML file, you can add one in based on the original score used for the transcription. In the metadata header of the MEI XML you will add the `<tempo>` element after the final `</staff>` element and before the `</measure>` element for the measure n="1" section. If there is a `<dir>` element before the `</measure>` element, place the `<tempo>` section above the `<dir>` element, like this:
 
-`   <tempo place="above" staff="1" tstamp="1">
-                     <rend fontname="VerovioText">Allegretto non troppo (M.M. Quarter Note = 108)</rend></tempo>`
+           `<tempo place="above" staff="1" tstamp="1">
+            <rend fontname="VerovioText">Allegretto non troppo (M.M. Quarter Note = 108)</rend></tempo>`
 
-`   <dir xml:id="d8a2a75" place="below" staff="1" tstamp="1.000000" vgrp="40">
-                        <rend xml:id="rzaahol" fontstyle="italic" fontweight="bold">pp</rend>
-                     </dir>`
-
+           `<dir xml:id="d8a2a75" place="below" staff="1" tstamp="1.000000" vgrp="40">
+            <rend xml:id="rzaahol" fontstyle="italic" fontweight="bold">pp</rend></dir>`
+                     
 The tempo marking of "Allegretto non troppo (M.M. Quarter Note = 108)" should be updated based on your incipit's tempo marking.
 
 ***Cross-staff chord***
 
 Use the @stem.with attribute to indicate that a stem will join a note on an adjacent stave. Identify "above" or "below" depending on the direction of the stem. View more details at [https://music-encoding.org/guidelines/v4/content/cmn.html#cmnChordsStems](https://music-encoding.org/guidelines/v4/content/cmn.html#cmnChordsStems).
+
+***Fixing placement of text***
+
+Directives, dynamics, and other text that is displayed above or below the incipit staves may sometimes need to be adjusted so that there is spacing around or between text. For example, to display the text "shake" below the directive "fast, narrow vibrato" you would use this format:
+
+              `<dir place="above" staff="1" tstamp="1.000000" vgrp="200">
+               <rend fontstyle="italic">shake</rend></dir>`
+
+              `<dir place="above" staff="1" tstamp="1.000000" vgrp="300"> (fast, narrow vibrato)</dir>`
