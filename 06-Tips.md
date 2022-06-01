@@ -66,3 +66,13 @@ Directives, dynamics, and other text that is displayed above or below the incipi
                <rend fontstyle="italic">shake</rend></dir>`
 
               `<dir place="above" staff="1" tstamp="1.000000" vgrp="300"> (fast, narrow vibrato)</dir>`
+
+***Adjust the placement of a slur or tie***
+
+A slur or tie may have a curve above or below notes. To adjust the placement go to the tie or slur that needs adjusting and change the @curvedir to "below" or "above." For example:
+
+              `<tie xml:id="tie-0000001622465473" startid="#note-0000001544221469" endid="#note-0000001942707126" curvedir="below"/>
+
+
+
+ 
