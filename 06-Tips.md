@@ -1,10 +1,12 @@
-**Citations**
+**Markdown Edits**
+
+***Citations***
 
 When there is an editor of a volume, add their name following the title before the publisher info.
 - For example: In *Music for piano. II,* edited by Sylvia Glickman. Bryn Mawr, Pa.: Hildegard Pub., 1997.
 - View this [example](https://github.com/annakijas1/rebalancing-music-canon/blob/main/_texts/beach-op015_no1_in_autumn.md)
 
-**Hyperlinking**
+***Hyperlinking***
 
 When hyperlinking in a md file include target="_blank" in the link so the page will open in a new window.
 - For example: `<a href="http://ks4.imslp.info/files/imglnks/usimg/d/d5/IMSLP364818-PMLP23855-Carreno_-_Gottschalck_Waltz.pdf" target="_blank">IMSLP.org</a>`
@@ -72,7 +74,17 @@ Directives, dynamics, and other text that is displayed above or below the incipi
 
 A slur or tie may have a curve above or below notes. To adjust the placement go to the tie or slur that needs adjusting and change the @curvedir to "below" or "above." For example:
 
-              `<tie xml:id="tie-0000001622465473" startid="#note-0000001544221469" endid="#note-0000001942707126" curvedir="below"/>
+              `<tie xml:id="tie-0000001622465473" startid="#note-0000001544221469" endid="#note-0000001942707126" curvedir="below"/>`
+
+***Aligning dynamics to appear on the same plane***
+
+When dynamics do not appear on the same plane it may be necessary to adjust the @tstamp and @vgrp elements. The first dynamic element, such as "p" should have a @tstamp that occurs sequentially before the next dynamic element, such as the crescendo. Both should have a @vgrp of "1." For example:
+
+              `<dir xml:id="dir-0000001114737751" place="above" staff="1" tstamp="1.000000">
+                  <rend xml:id="rend-0000002079587357" rend="none" fontfam="FreeSerif" fontstyle="italic" fontweight="bold" vgrp="1">p</rend>       
+               </dir>
+               <hairpin xml:id="hairpin-0000000324552112" staff="1" tstamp="1.800000" tstamp2="0m+4.5000" form="cres" place="above" 
+               vgrp="1"/>`
 
 
 
