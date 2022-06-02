@@ -42,6 +42,7 @@ Rewrite the section with the following encoding, which will reorder the tempo ma
 
                         `<rend xml:id="rend-0000000405400175" fontname="VerovioText">Vivace Quarter Note</rend> = 160-176</tempo>`
 
+
 ***Adding in a missing tempo marking***
 
 If there should be a tempo marking in the score, but it does not appear in the MEI XML file, you can add one in based on the original score used for the transcription. In the metadata header of the MEI XML you will add the `<tempo>` element after the final `</staff>` element and before the `</measure>` element for the measure n="1" section. If there is a `<dir>` element before the `</measure>` element, place the `<tempo>` section above the `<dir>` element, like this:
@@ -60,7 +61,7 @@ Use the @stem.with attribute to indicate that a stem will join a note on an adja
 
 ***Fixing placement of text***
 
-Directives, dynamics, and other text that is displayed above or below the incipit staves may sometimes need to be adjusted so that there is spacing around or between text. For example, to display the text "shake" below the directive "fast, narrow vibrato" you would use this format:
+Directives, dynamics, and other text that is displayed above or below the incipit staves may sometimes need to be adjusted so that there is spacing around or between text. If adjusting spacing between text, you'll need to increase the tstamp for the second piece of text/phrase. For example, to display the text "shake" below the directive "fast, narrow vibrato" you would use this format:
 
               `<dir place="above" staff="1" tstamp="1.000000" vgrp="200">
                <rend fontstyle="italic">shake</rend></dir>`
