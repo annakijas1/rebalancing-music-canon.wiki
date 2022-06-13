@@ -104,6 +104,44 @@ to
               <dynam xml:id="dir-0000000666516987" place="above" staff="2" tstamp="3.000000" vgrp="1">
               <rend xml:id="rend-0000000395809410" rend="none" fontstyle="italic">espress.</rend>`
  
+#### Aligning pedal markings
+
+Add matching @vgrp to pedal up and down elements so they align on the same plane. For example (Beach op. 15, no. 4), change:
+
+             `<pedal staff="2" tstamp="1" dir="down" place="below"/>
+              <pedal staff="2" tstamp="3" dir="up" place="below"/>
+              <pedal staff="2" tstamp="4" dir="down" place="below"/>
+              <pedal staff="2" tstamp="6" dir="up" place="below"/>`
+
+to
+
+              `<pedal staff="2" tstamp="1" dir="down" place="below" vgrp="1"/>
+               <pedal staff="2" tstamp="3" dir="up" place="below" vgrp="1"/>
+               <pedal staff="2" tstamp="4" dir="down" place="below" vgrp="1"/>
+               <pedal staff="2" tstamp="6" dir="up" place="below" vgrp="1"/>`
+
+### Correcting the shape of a slur
+
+Switch from tie to slur, correct @startid and @endid, and the slur will avoid going through things. For example Beach op. 60), change:
+ 
+                   `<tie startid="#note-0000000776271432" endid="#note-0000002067897949" curvedir="above"/>`
+ 
+to
+                   
+                   `<slur startid="#note-0000000776271432" endid="#note-0000002067897949" curvedir="above"/>`
+
+### Correcting ‘floating’ ties
+ 
+Make sure it is a tie element (not a slur) and correct @startid and @endid. For example (Beach op. 60), change
+ 
+                   `<slur xml:id="slur-0000000912727500" startid="#note-0000000850084654" endid="#note-0000001834948503" curvedir="below" />
+                     <slur xml:id="slur-0000001395184307" startid="#note-0000000850084654" endid="#note-0000001834948503" curvedir="below" />`
+ 
+to
+ 
+                     `<tie xml:id="slur-0000000912727500" startid="#note-0000000850084654" endid="#note-0000001834948503" curvedir="below" />
+                     <tie xml:id="slur-0000001395184307" startid="#note-0000000172525003" endid="#note-0000000576646817" curvedir="below" />`
+
 
 
 
