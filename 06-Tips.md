@@ -62,14 +62,6 @@ The tempo marking of "Allegretto non troppo (M.M. Quarter Note = 108)" should be
 Use the @stem.with attribute to indicate that a stem will join a note on an adjacent stave. Identify "above" or "below" depending on the direction of the stem. View more details at [https://music-encoding.org/guidelines/v4/content/cmn.html#cmnChordsStems](https://music-encoding.org/guidelines/v4/content/cmn.html#cmnChordsStems).
 
 ### Alignment issues
-#### Fixing placement of text
-
-Directives, dynamics, and other text that is displayed above or below the incipit staves may sometimes need to be adjusted so that there is spacing around or between text. If adjusting spacing between text, you'll need to increase the tstamp for the second piece of text/phrase. For example, to display the text "shake" below the directive "fast, narrow vibrato" you would use this format:
-
-              `<dir place="above" staff="1" tstamp="1.000000" vgrp="200">
-               <rend fontstyle="italic">shake</rend></dir>`
-
-              `<dir place="above" staff="1" tstamp="1.000000" vgrp="300"> (fast, narrow vibrato)</dir>`
 
 #### Adjust the placement of a slur or tie
 
